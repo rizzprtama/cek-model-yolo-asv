@@ -1,0 +1,11 @@
+# hasil uji, dibuat ulang setiap kali alat dijalankan
+log/
+
+# model dan dataset uji (besar, sering berganti)
+*.onnx
+folder_uji/
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
